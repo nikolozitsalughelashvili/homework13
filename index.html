@@ -1,13 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <link rel="stylesheet" href="style.css" />
-        <script src="app.js" defer></script>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
     <title>Side Panel Components</title>
-</head>
-<body>
-    
-</body>
+  </head>
+  <body>
+    <div class="buttons">
+      <button id="menuBtn">☰ Menu</button>
+      <button id="todoBtn">📝 Todo</button>
+      <button id="calcBtn">🧮 Calculator</button>
+    </div>
+
+    <!-- Mobile Menu Panel -->
+    <div class="panel" id="mobile-menu">
+      <h2>Menu</h2>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Profile</a></li>
+      </ul>
+    </div>
+
+    <!-- Todo Panel -->
+    <div class="panel" id="todo-panel">
+      <h2>Todo App</h2>
+      <input type="text" id="todoInput" placeholder="Enter task" />
+      <button id="addTodo">Add</button>
+      <ul id="todoList"></ul>
+    </div>
+
+    <!-- Calculator Panel -->
+    <div class="panel" id="calculator-panel">
+      <h2>Calculator</h2>
+      <input type="number" id="num1" placeholder="Number 1" />
+      <input type="number" id="num2" placeholder="Number 2" />
+      <br />
+      <br />
+      <br />
+      <button class="operator">+</button>
+      <button class="operator">-</button>
+      <button class="operator">*</button>
+      <button class="operator">/</button>
+      <h3>Result:</h3>
+      <div id="result"></div>
+    </div>
+  </body>
 </html>

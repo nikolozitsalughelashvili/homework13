@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Buttons */
+.buttons {
+  position: fixed;
+  left: 20px;
+  top: 10rem;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Panels */
+.panel {
+  position: fixed;
+  top: 0;
+  right: -330px;
+  width: 300px;
+  height: 100vh;
+  background: #f4f4f4;
+  box-shadow: -2px 0 5px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  transition: 0.5s;
+}
+
+.panel.active {
+  right: 0px;
+}
+
+.panel li {
+  list-style: none;
+}
+
+.panel li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 18px;
+}
